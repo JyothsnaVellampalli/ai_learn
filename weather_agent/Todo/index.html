@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pink & Green Todo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1><span class="accent">Pink</span> <span class="amp">&</span> <span class="accent-green">Green</span> Todos</h1>
+    </header>
+
+    <section class="new-todo">
+      <form id="todo-form" autocomplete="off">
+        <div class="field-group">
+          <input id="todo-title" type="text" placeholder="What needs to be done?" required maxlength="120" />
+          <input id="todo-notes" type="text" placeholder="Notes (optional)" maxlength="240" />
+        </div>
+        <button type="submit" class="btn primary">Add</button>
+      </form>
+    </section>
+
+    <section class="controls">
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="active">Active</button>
+        <button class="chip" data-filter="completed">Completed</button>
+      </div>
+      <div class="actions">
+        <button id="clear-completed" class="btn ghost">Clear completed</button>
+      </div>
+    </section>
+
+    <section class="list">
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+
+    <footer class="app-footer">
+      <small>Saved locally • Click Edit to modify, or double‑click a title for quick edit</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
